@@ -1,0 +1,514 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.portfolio-container{
+   min-height: 100vh;
+   width: 100%;
+   display: flex;
+   color: #781414;
+}
+.navlist{
+    display: flex;
+    gap: 3.5rem;
+    height: 15vh;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+}
+.navlist li{
+    list-style: none;
+    display: inline-block;
+}
+.navlist li a{
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1 rem;
+    color:#ffffff ;
+    position: relative;
+}
+.left-containr, .right-container{
+    height: 100vh;
+   
+}
+.left-container{
+    background: #262525;
+    width: 70%;
+    padding-left: 3rem;
+    display: flex;
+    align-items: center;
+     
+}
+.right-container{
+    background:linear-gradient(-45deg, #3877ff,#262525 70%);
+    width: 30%;
+    display: flex;
+    align-items: center;
+     
+}
+
+
+.icons .fa-brands{
+    color: #bbb;
+    font-size: 1.7rem;
+}
+.icons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+.content{
+    margin-left: 4rem;
+
+}
+.content .intro{
+    font-size: 1.5rem;
+    color: #fff;
+     
+}
+.content .intro span{
+    color: #5db9ee;
+}
+.content h1{
+    font-size: 4rem;
+    color: #5db9ee;
+}
+.content .detail{
+    font-size: 1.1rem;
+    color: #fff;
+    max-width: 38rem;
+    margin: 1.1rem 0 3rem 0;
+    line-height: 1.8rem;
+}
+
+
+/* HIRE ME AND VIEW PROJECTS BUTTONS */        /* HIRE ME AND VIEW PROJECTS BUTTONS */
+
+
+
+.btn-container button{
+    border: .1rem solid #5db9ee;
+    font-size: 1.1rem;
+    padding: .8rem 1.8rem;
+    border-radius: .5rem;
+    cursor: pointer;
+    transition: .5s ease;
+}
+button:nth-child(1){
+    background: transparent;
+    color: #5db9ee;
+}
+button:nth-child(2){
+    background: transparent;
+    color: #5db9ee;
+    margin-left: 2rem;
+}
+button:nth-child(1):hover{
+    background: #5db9ee;
+    color: #262525;
+}
+button:nth-child(2):hover{
+    background: #5db9ee;
+    color: #262525;
+}
+
+
+
+/* ICONS FACEBOOK LINKEDIN GITHUB INSTAGRAM */        /* ICONS FACEBOOK LINKEDIN GITHUB INSTAGRAM */
+
+
+
+.icons .fa-brands:hover{
+    cursor: pointer;
+    background: linear-gradient(#fff, #3877ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.design .circle{
+aspect-ratio: 1;
+position: absolute;
+border-radius: 50%;
+top: 50%;
+left: 70%;
+transform: translate(-50%, -50%);
+}
+.circle:nth-child(1){
+background: linear-gradient(90deg,transparent 50%,#262525 50%);
+width: 38rem;
+}
+.circle:nth-child(2){
+width: 30rem;
+background-image: url(IMG_8872.jpg);
+background-size: 100%;
+background-repeat: no-repeat;
+border: 1rem solid white;
+box-shadow: 
+0 0 1rem #fff,
+inset 0 0 1rem #fff,
+0 0 2rem #3877ff,
+inset 0 0 2rem #3877ff,
+0 0 4rem #3877ff,
+inset 0 0 4rem #3877ff;
+}
+.navlist li a::after, .navlist .active::after{
+    content: '';
+    position: absolute;
+    background: #fff;
+    width: 100%;
+    height: .1rem;
+    left: 0;
+    bottom: -5px;
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform .5s;
+}
+.navlist li a:hover::after, .navlist .active::after{
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}
+
+
+
+/* ABOUT SECTION */            /* ABOUT SECTION */
+
+
+
+
+.about{
+    background: #262525;
+    padding: 15rem 5rem;
+    min-height: 100vh;
+    width: 100%;
+    /* display: flex; */
+    color: #5db9ee;
+    place-items: center;
+  
+}
+.about h1{
+    font-size: 3rem;
+    padding-left:36rem;
+}
+.paragraph{
+   
+    font-size: 1.5rem;
+    color: #fff;
+    max-width: 38rem;
+    margin: 5rem 0 5rem 0;
+    line-height: 2.4rem;
+    margin-right: -38rem;
+  
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.img_about {
+    margin-left: -55rem;
+    margin-top: -32rem;
+    animation: float 2s ease-in-out infinite;
+}
+
+
+
+
+/* SERVICES SECTION */               /* SERVICES SECTION */
+
+
+
+
+.services{
+    background: #262525;
+    padding: 15rem 5rem;
+    min-height: 100vh;
+    width: 100%;
+    color: #5db9ee;
+    place-items: center;
+}
+.services h1{
+    font-size: 3rem;
+    padding-right: 36rem;
+}
+.services .paragraph2{
+    /* font-size: 1.5rem;
+    color: #fff; */
+    font-size: 1.5rem;
+    color: #fff;
+    max-width: 38rem;
+    margin: 5rem 0 5rem 0;
+    line-height: 2.4rem;
+    margin-right: 38rem;
+}
+.services .img_services{
+    margin-right: -55rem;
+    margin-top: -32rem;
+    animation: float 2s ease-in-out infinite;
+}
+
+
+
+/* PORTFOLIO SECTION */                   /* PORTFOLIO SECTION */
+
+
+
+.portfolio{
+    background: #262525;
+
+    min-height: 100vh;
+    width: 100%;
+    color: #5db9ee;
+}
+
+
+/* animate */
+
+/* .outline_container{
+    margin:auto;
+    padding: 2rem;
+    width: 300px;
+    background: #262525;
+    border-radius: 10px;
+    position: ;
+}
+
+.outline_container::after,  .outline_container::after{
+    content:'';
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-image: conic-gradient(transparent 70%, blue);
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    z-index: -1;
+    padding: 3px;
+
+}
+.outline_container::before{
+   filter: blur(1.5rem) ;
+   opacity: 0.5 ;
+
+
+}
+ */
+
+
+
+
+/* animate end */
+
+
+
+.portfolio_heading h1{
+    font-size: 3rem;
+    text-align: center;
+    padding: 8rem 5rem;
+}
+.portfolio_heading h2{
+    font-size: 2rem;
+    margin-left: 8rem;
+}
+.outline_container{
+    border: #5db9ee solid 0.2rem;
+    width: 70%;
+    padding: 2.8rem;
+    margin-top: 1rem;
+    margin-left: 8rem;
+    color: #5db9ee;
+
+    
+}
+.projects_paragraph{
+    color: #fff;
+}
+.projects_paragraph h1{
+    font-size: 1.4rem;
+    margin-left: -0.5rem;
+    margin-top: -1rem;
+}
+.projects_paragraph p{
+    font-size: 1.2rem;
+    margin-left: 2rem;
+    margin-top: 1.2rem;
+}
+
+
+
+  /* CONTACT SECTION  */                   /* CONTACT SECTION */
+
+  .contact{
+    background: #262525;
+    min-height: 100vh;
+    width: 100%;
+    color: #5db9ee;
+}
+.contact h1{
+    font-size: 3rem;
+    text-align: center;
+    padding: 8rem 5rem;
+    
+
+}
+.intro {
+    margin-bottom: 4rem;
+}
+.web_developer{
+    margin-bottom: 4rem;
+}
+
+
+
+
+/* FORM TABLE  */                   /* FORM TABLE */
+
+
+
+
+
+
+
+.form-container{
+    margin-top: -5rem;
+    margin-left: 8rem;
+}
+
+
+
+.full-name{
+    width: 100%;
+    padding: 2rem;
+    border-radius: .5rem;
+    border: none;
+    font-size: 1.3rem;
+}
+.full-name input {
+    background-color: transparent;
+    border: #5db9ee solid 0.1rem;
+    height: 2rem;
+    color: #fff;
+}
+.full-name input::placeholder {
+    color: #fff;
+}
+
+
+
+
+
+
+.last-name{
+    width: 100%;
+    padding: 2rem;
+    border-radius: .5rem;
+    border: none;
+    font-size: 1.3rem;
+}
+.last-name input {
+    background-color: transparent;
+    border: #5db9ee solid 0.1rem;
+    height: 2rem;
+    color: #fff;
+}
+.last-name input::placeholder {
+    color: #fff;
+}
+
+
+
+
+.email_address{
+    width: 100%;
+    padding: 2rem;
+    border-radius: .5rem;
+    border: none;
+    font-size: 1.3rem;
+}
+.email_address input {
+    background-color: transparent;
+    border: #5db9ee solid 0.1rem;
+    height: 2rem;
+    color: #fff;
+}
+.email_address input::placeholder {
+    color: #fff;
+}
+
+
+
+
+
+.phone_number{
+    width: 100%;
+    padding: 2rem;
+    border-radius: .5rem;
+    border: none;
+    font-size: 1.3rem;
+}
+.phone_number input {
+    background-color: transparent;
+    border: #5db9ee solid 0.1rem;
+    height: 2rem;
+    color: #fff;
+}
+.phone_number input::placeholder {
+    color: #fff;
+}
+
+
+
+
+
+.message{
+    width: 100%;
+    padding: 2rem;
+    border-radius: .5rem;
+    border: none;
+    font-size: 1.3rem;
+}
+.message textarea {
+    background-color: transparent;
+    border: #5db9ee solid 0.1rem;
+    height: 2rem;
+    color: #fff;
+}
+.message textarea::placeholder {
+    color: #fff;
+}
+
+
+
+
+.submit{
+    width: 100%;
+    padding: 1rem;
+    border-radius: .5rem;
+    border: none;
+    margin-bottom: 2rem;
+    font-size: 1.4rem;
+    background-color: #5db9ee;
+    color: #252626;
+    cursor: pointer;
+}
+
+
+.image_hand{
+    animation: float 2s ease-in-out infinite;
+}
+
+
+
+/* WEB DEVELPER ANNIMATION  */
+
